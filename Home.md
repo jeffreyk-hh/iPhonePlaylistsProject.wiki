@@ -1,4 +1,4 @@
-Welcome to the **iPhonePlaylistsProject** wiki! This is the space that will equip you with all you need to deal with playlists on your iPhone.
+Welcome to the **iPhone Playlists** wiki! This is the space that will equip you with all you need to deal with playlists on your iPhone.
 
 
 The following topics are covered:
