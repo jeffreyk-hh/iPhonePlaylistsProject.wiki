@@ -5,4 +5,5 @@ A playlist is a list of audio files that can be played back on a media player ei
 (For more information visit [wikipedia.org](https://en.wikipedia.org/wiki/Playlist). 
 ### Example
 This is how playlist on your iPhone:
+
 ![iPhone Playlist_git](https://user-images.githubusercontent.com/94018068/143574961-1e52e488-8bf8-466e-9cc0-f4d2c40e412f.png)
