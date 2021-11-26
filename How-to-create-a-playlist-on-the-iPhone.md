@@ -10,5 +10,5 @@ The **Music App** is installed on your iPhone.
 6. Tap **Done**.
 ### Result
 You have successfully created a playlist on your iPhone.
-### Next steps
+### Tip
 Keep your playlist updated by adding new songs regularly.
