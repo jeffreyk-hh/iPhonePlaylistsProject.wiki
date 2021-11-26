@@ -1,7 +1,23 @@
-Welcome to the iPhonePlaylistsProject wiki! This is the space that will equip you with knowledge about how to create and maintain your iPhone playlist.
+Welcome to the **iPhonePlaylistsProject** wiki! This is the space that will equip you with all you need to deal with playlists on your iPhone.
+
 
 The following topics are covered:
 
-* [How to add a song to a playlist on the iPhone](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist)
+***
+
+_**What is...**_
+* [a playlist](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist)
+* [a good playlist length](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-good-playlist-length)
+
+_**How to...**_
+* [create a playlist on the iPhone](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/How-to-create-a-playlist-on-the-iPhone)
+* [add a song to a playlist on the iPhone](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist)
+* [delete a song from a playlist on the iPhone](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/How-to-delete-a-song-from-a-playlist-on-the-iPhone)
+
+_**Additional information**_
+* [Playlist Types](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/Playlist-Types)
 
 
+***
+
+Enjoy!
