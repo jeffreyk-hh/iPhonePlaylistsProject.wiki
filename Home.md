@@ -23,5 +23,5 @@ _**Additional information**_
 Enjoy!
 
 
-1. [What is a playlist](#My-Topic-Title)
+1. [What is a playlist](#How-to-create-a-playlist-on-the-iPhone)
 2. [My topic subtitle](#my-topic-subtitle)
