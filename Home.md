@@ -22,6 +22,6 @@ _**Additional information**_
 
 Enjoy!
 
-
+# Table of Contents
 1. [What is a playlist](#What-is-a-playlist)
 2. [My topic subtitle](#my-topic-subtitle)
