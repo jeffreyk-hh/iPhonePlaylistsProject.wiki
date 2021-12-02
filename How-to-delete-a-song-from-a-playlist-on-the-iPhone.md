@@ -1,5 +1,5 @@
 ### Summary
-Here you will learn how to delete a song from a [playlist](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist-(on-iPhone)) on your iPhone.
+Here you will learn how to delete a song from a [playlist](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist-(on-iPhone)) on your iPhone. (Note: Make sure that you really really want to delete the song from the playlist.)
 ### Prerequisites
 You have [added a song to your iPhone](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/How-to-add-a-song-to-a-playlist-on-the-iPhone) – and now want to delete it again.
 ### Steps
@@ -11,5 +11,3 @@ You have [added a song to your iPhone](https://github.com/jeffreyk-hh/iPhonePlay
 5. Tap **Done**.
 ### Result
 You have successfully deleted a song from the playlist on your iPhone.
-### Tip
-Make sure that you _really really_ want to delete the song from the playlist.
