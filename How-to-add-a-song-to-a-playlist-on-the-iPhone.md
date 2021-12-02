@@ -1,5 +1,5 @@
 ### Summary
-This section describes how to add a song to a [playlist](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist-(on-iPhone)) on your iPhone.
+Here you will learn how to add a song to a [playlist](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist-(on-iPhone)) on your iPhone.
 ### Prerequisites
 You have [created a playlist on your iPhone](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/How-to-create-a-playlist-on-the-iPhone).
 ### Steps
