@@ -1,5 +1,5 @@
 ### Summary
-This section provides you with an overview of different [playlist](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist-(on-iPhone)) types.
+Here you will find an overview of different [playlist](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist-(on-iPhone)) types.
 ### Overview of playlist types
 | Scenario | Genre | Song Example (Artist/Band) |
  --- | --- | ---
