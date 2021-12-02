@@ -1,5 +1,5 @@
 ### Summary
-This section describes how to create a [playlist](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist-(on-iPhone)) on your iPhone.
+Here you will learn how to create a [playlist](https://github.com/jeffreyk-hh/iPhonePlaylistsProject/wiki/What-is-a-playlist-(on-iPhone)) on your iPhone.
 ### Prerequisites
 The **Music App** is installed on your iPhone.
 ### Steps
